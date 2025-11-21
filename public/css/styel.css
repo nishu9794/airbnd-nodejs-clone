@@ -1,0 +1,54 @@
+/* body{
+    background-color: aquamarine;
+} */
+ .navbar{
+    height: 4rem;
+ }.fa-compass{
+    color: red;
+    height: 2rem;
+ }.ffot{
+    text-align: center;
+    color: black;
+    font-size: 1.5rem;
+ }.cont{
+    text-align: center;
+ }.foot{
+    background-color: bisque;
+ }.-fuild{
+   margin-left: 2rem;
+ }.card{
+   margin-left: 2rem;
+   margin-bottom: 1rem;
+ }.h{
+   text-align: center;
+ }.j{
+   text-align: center;
+   justify-content: center !important;
+   margin-left: 14rem;
+   margin-top: 2rem;
+
+}.b{
+   border-color: blue !important;
+   background-color: whitesmoke !important;
+}.ed{
+   text-align: center;
+   margin-top: 3rem;
+}.nw{
+  background-color: bisque;
+   
+}.control{
+   border-color: aqua !important;
+}.si{
+   justify-content: center;
+   text-align: center;
+   border-color: aqua !important;
+   margin-top: 1rem !important;
+}.ee{
+   border-color: aqua;
+   margin-top: 4rem;
+   background-color: burlywood;
+   height: 300px;
+   width: 200px;
+}.kk{
+   text-align: center;
+}

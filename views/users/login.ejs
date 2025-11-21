@@ -1,0 +1,17 @@
+<% layout('layout/boiler.ejs')-%>
+<div class="kk"> <h1 class="text-bold" > Log in here</h1></div>
+<div class="container ee">
+    <form action="/login" method="post" class="si mt-2">
+
+        <label for=""><b> username
+        </b></label>
+        <input type="text" name="username" id="username"><br><br>
+        <label for=""><b> password
+        </b></label>
+        <input type="password" name="password" placeholder="password" id="password" required><br><br>
+
+        <button class="btn btn-info">login</button> <br><br> <br>
+        <p>OR</p>
+        <button class="btn btn-success"><a class="nav-link" href="/singup"> singup</a></button>
+    </form>
+</div>

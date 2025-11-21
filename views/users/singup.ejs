@@ -1,0 +1,21 @@
+<% layout('layout/boiler.ejs')-%>
+<div class="kk"> <h1 class="text-bold"> sing up page  </h1> </div>
+<div class="container ee ">
+    <div class="row">
+        <form action="/singup"method="post" class="si" >
+
+            <label for=""><b> username
+            </b></label>
+            <input type="text" name="username" id="username"  required><br><br>
+            <label for=""><b> email
+            </b></label>
+            <input type="email" name="email" id="email"><br><br>
+            <label for=""><b> password
+            </b></label>
+            <input type="password" name="password" placeholder="password" id="password" required><br><br>
+
+            <button class=" btn btn-success"> singup</button>
+           
+        </form>
+    </div>
+</div>

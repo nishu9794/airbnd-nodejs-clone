@@ -1,0 +1,47 @@
+<% layout('layout/boiler.ejs')-%>
+<body>
+
+
+
+
+        
+
+
+        
+    
+
+   
+
+
+
+    <div class="container j">
+
+
+
+        <div class="card j" style="width: 34rem; height: 8rme;">
+            <img src="<%= list.image %>" class="card-img-top" alt="listing_image">
+            <div class="card-body">
+             <h5 class="card-title">Listing</h5><ul>
+                   <p class="card-text"> <b>Title:</b>  <%= list.title %></p>    
+                 <p class="card-text"> <b> Description : </b>  <%= list.description %></p>    
+                 <p class="card-text">   <b>price :</b>  &#8377;<%= list.price %></p>    </li> 
+                 <p class="card-text"> <b>Location : </b>  <%= list.location%></p>    </li> 
+                 <p class="card-text"> <b>country :</b>  <%= list.country %></p>    </li> 
+              <a href=" /listings/<%=list._id %>/edit" class="btn btn-primary">edit listings</a><br> <br>
+              <form action="/listings/<%= list._id %>/?_method=DELETE"   method="post"><button class="btn btn-danger">delete</button></form>
+            </div>
+          </div>
+    </div><br><hr>
+    <div class="container j">
+ <h2>Leave your review </h2>
+<form action="/reviews" method="get">
+<label for="raing"> <h3> Rating </h3> </label>
+<input type="range"min="1"max="5" class="form-range" id="rating"name="rating">
+<label for="comment"> <h3> comment </h3> </label>
+<textarea name="comment" id="comment" class="form-control border-success"></textarea><br>
+ <button class="btn btn-warning  hh"> submit</button>
+</form>
+
+    </div>
+</body>
+</html>

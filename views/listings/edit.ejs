@@ -1,0 +1,32 @@
+<% layout('layout/boiler.ejs')-%>
+<body>
+
+    <div class="container ed">
+ <div class="card b">
+        <h2> Edit Your Listing</h2><br>
+
+        <form  method="post" action="/listings/<%=listings._id %>?_method=PUT">
+            <label for=""> <b>Title Name: </b></label>
+            <input type="text" name="listings[title]"  value="<%= listings.title %> "> <br><br>
+            <label for=""> <b> Discription Name: </b></label>
+            <input type="text" name="listings[description]" value="<%= listings.description %>"><br><br>
+            <label for=""> <b>  Image URL:</b>  </label>
+            <input type="text" name="listings[image]"  value="<%= listings.image %>"><br><br>
+            <label for=""> <b>  Price : </b> </label>
+            <input type="number" name="listings[price]"  value="<%= listings.price %>"><br><br>
+            <label for="">  <b>Location:  </b> </label>
+            <input type="text" name="listings[location]" value="<%= listings.location %>"><br><br>
+            <label for="">  <b> Contry:  </b>  </label>
+            <input type="text" name="listings[country]" value="<%= listings.country %>"><br><br>
+            <button> edit</button>
+           
+    
+    
+        </form> 
+   
+    </div>
+
+    </div>
+  
+</body>
+</html>
